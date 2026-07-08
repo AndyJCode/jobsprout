@@ -1,0 +1,110 @@
+{
+  "summary": "Economics graduate (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026. Built healthcare prediction projects end to end: a diabetes-risk model with a plain-English LLM assistant, and a heart-disease pipeline with experiment tracking, automated quality checks, and drift monitoring. Works in Python and SQL with scikit-learn, MLflow, and Evidently.",
+  "skills": [
+    "Python",
+    "SQL",
+    "scikit-learn",
+    "XGBoost",
+    "pandas",
+    "NumPy",
+    "Jupyter Notebook",
+    "MLflow",
+    "DVC",
+    "Evidently",
+    "Docker",
+    "GitHub Actions",
+    "pytest",
+    "Streamlit",
+    "EDA",
+    "Statistical Analysis",
+    "Hypothesis Testing",
+    "Feature Engineering",
+    "Predictive Modeling",
+    "Microeconomics",
+    "Macroeconomics",
+    "Econometrics"
+  ],
+  "recent_roles": [
+    {
+      "title": "Business Development Consulting Intern",
+      "company": "Runwei",
+      "dates": "01/2023 – 05/2023",
+      "highlights": [
+        "Conducted a 7-competitor market analysis with tech stack evaluations.",
+        "Built financial projection models in Excel to estimate revenue potential.",
+        "Delivered an investor presentation translating quantitative findings into clear recommendations."
+      ]
+    },
+    {
+      "title": "Customer Experience & Sales Associate",
+      "company": "Uniqlo",
+      "dates": "08/2022 – Present",
+      "highlights": [
+        "Analyzed inventory turnover and sales performance metrics to optimize restocking.",
+        "Processed high-volume transactions with zero discrepancies.",
+        "Delivered service to 1,000+ customers during peak season, maintaining store ratings above 4.6/5."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Diabetes Risk Prediction & LLM Assistant",
+      "description": "Built an end-to-end ML pipeline predicting diabetes risk from patient health metrics; performed EDA, applied KNN imputation, and engineered features through statistical testing.",
+      "tech_stack": [
+        "Python",
+        "XGBoost",
+        "MLflow",
+        "Streamlit",
+        "Evidently"
+      ],
+      "metrics": {
+        "ROC-AUC": "0.8551"
+      }
+    },
+    {
+      "name": "Heart Disease Predictive Analytics — Production MLOps Pipeline",
+      "description": "Engineered a reproducible analysis pipeline classifying heart disease risk; tracked experiments and metrics with MLflow; versioned data with DVC for full audit traceability.",
+      "tech_stack": [
+        "Python",
+        "MLflow",
+        "DVC",
+        "Evidently",
+        "pytest"
+      ],
+      "metrics": {
+        "data drift monitoring": "implemented",
+        "automated quality checks": "via GitHub Actions and pytest"
+      }
+    },
+    {
+      "name": "Customer Churn Analysis — Banking Dataset",
+      "description": "Built and compared Logistic Regression, Decision Tree, and Random Forest classifiers; addressed 9% missing values via mean imputation; selected Random Forest as the strongest of the three models on held-out data.",
+      "tech_stack": [
+        "Logistic Regression",
+        "Decision Tree",
+        "Random Forest"
+      ],
+      "metrics": {}
+    }
+  ],
+  "education": [
+    {
+      "degree": "AI & Machine Learning Professional Certification",
+      "school": "TripleTen",
+      "date": "May 2025 – Apr 2026 (Completed)",
+      "details": "Coursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment"
+    },
+    {
+      "degree": "B.A. Economics",
+      "school": "Queens College, CUNY",
+      "date": "2019 – 2023",
+      "details": "Minor in Business & Liberal Arts | SEEK"
+    }
+  ],
+  "metrics": {
+    "diabetes_risk_prediction_roc_auc": "0.8551",
+    "heart_disease_classification_f1_score": "not specified"
+  },
+  "_source_file": "Resume_Healthcare.pdf",
+  "_raw_text": "Andy Jiang\nandyjiang100@gmail.com | 555-010-0000 | New York, NY | linkedin.com/in/andy-jiang-35591a1b8 | github.com/AndyJCode\nSUMMARY\nEconomics graduate (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026. Built\nhealthcare prediction projects end to end, including a diabetes-risk model with a plain-English LLM assistant. Works in Python\nand SQL with scikit-learn, MLflow, and Evidently.\nSKILLS\n● Languages & ML: Python, SQL, scikit-learn, XGBoost, pandas, NumPy, Jupyter Notebook\n● MLOps & Reproducibility: MLflow, DVC, Evidently, Docker, GitHub Actions, pytest, Streamlit\n● Analytical Methods: EDA, Statistical Analysis, Hypothesis Testing, Feature Engineering, Predictive Modeling\n● Coursework Foundations: Microeconomics, Macroeconomics, Econometrics\nHEALTHCARE ANALYTICS PROJECTS\nDiabetes Risk Prediction & LLM Assistant 04/2026\n● Built an end-to-end ML pipeline predicting diabetes risk from patient health metrics; performed EDA, applied KNN\nimputation, and engineered features through statistical testing.\n● Compared six predictive models and selected XGBoost with ROC-AUC of 0.8551 on the test set.\n● Deployed an interactive Streamlit dashboard with LLM-generated plain-English explanations so clinicians and patients\ncould understand why the model flagged a given case.\n● Stack: Python, XGBoost, MLflow, Streamlit, Evidently. GitHub: diabetes-prediction-model.\nHeart Disease Predictive Analytics — Production MLOps Pipeline 03/2026\n● Engineered a reproducible analysis pipeline classifying heart disease risk; tracked experiments and metrics with MLflow;\nversioned data with DVC for full audit traceability.\n● Monitored data drift with Evidently to keep the model reliable as new patient data arrives in production.\n● Automated quality checks via GitHub Actions and pytest to enforce data and model integrity on every update.\n● Stack: Python, MLflow, DVC, Evidently, pytest. GitHub: Complete-MLOps-Pipeline.\nEXPERIENCE\nBusiness Development Consulting Intern — Runwei 01/2023 – 05/2023\n● Conducted a 7-competitor market analysis with tech stack evaluations and built financial projection models in Excel to\nestimate revenue potential.\n● Delivered an investor presentation translating quantitative findings into clear written and visual recommendations for\nnon-technical decision-makers.\nCustomer Experience & Sales Associate — Uniqlo 08/2022 – Present\n● Analyzed inventory turnover and sales performance metrics to optimize restocking; processed high-volume transactions\nwith zero discrepancies.\n● Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5.\nADDITIONAL PROJECT\nCustomer Churn Analysis — Banking Dataset 08/2025\n● Built and compared Logistic Regression, Decision Tree, and Random Forest classifiers; addressed 9% missing values via\nmean imputation; selected Random Forest as the strongest of the three models on held-out data.\nEDUCATION\nTripleTen — AI & Machine Learning Professional Certification (9 mo.) Completed 04/2026\nCoursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment\nQueens College, CUNY — B.A. Economics, Minor in Business & Liberal Arts | SEEK 2019 – 2023"
+}

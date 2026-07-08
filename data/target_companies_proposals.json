@@ -1,0 +1,466 @@
+{
+  "_researched_at": "2026-05-17T19:53:25.654998+00:00",
+  "_summary": {
+    "fixable_found": 11,
+    "manual_only": 17,
+    "still_missing": 10
+  },
+  "proposals": [
+    {
+      "name": "OpenAI",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "openai"
+      },
+      "found": true,
+      "proposed_ats": "ashby",
+      "proposed_slug": "openai",
+      "job_count": 678,
+      "detail": "verified 678 jobs via ashby/openai"
+    },
+    {
+      "name": "Hugging Face",
+      "original": {
+        "ats": "lever",
+        "slug": "huggingface"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Together AI",
+      "original": {
+        "ats": "ashby",
+        "slug": "togetherai"
+      },
+      "found": true,
+      "proposed_ats": "greenhouse",
+      "proposed_slug": "togetherai",
+      "job_count": 56,
+      "detail": "verified 56 jobs via greenhouse/togetherai"
+    },
+    {
+      "name": "Etsy",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "etsy"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Peloton",
+      "original": {
+        "ats": "workday",
+        "slug": "peloton"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Warby Parker",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "warbyparker"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Spotify",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "spotify"
+      },
+      "found": true,
+      "proposed_ats": "lever",
+      "proposed_slug": "spotify",
+      "job_count": 202,
+      "detail": "verified 202 jobs via lever/spotify"
+    },
+    {
+      "name": "Brex",
+      "original": {
+        "ats": "ashby",
+        "slug": "brex"
+      },
+      "found": true,
+      "proposed_ats": "greenhouse",
+      "proposed_slug": "brex",
+      "job_count": 232,
+      "detail": "verified 232 jobs via greenhouse/brex"
+    },
+    {
+      "name": "Plaid",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "plaid"
+      },
+      "found": true,
+      "proposed_ats": "lever",
+      "proposed_slug": "plaid",
+      "job_count": 0,
+      "detail": "verified 0 jobs via lever/plaid"
+    },
+    {
+      "name": "Figma",
+      "original": {
+        "ats": "lever",
+        "slug": "figma"
+      },
+      "found": true,
+      "proposed_ats": "greenhouse",
+      "proposed_slug": "figma",
+      "job_count": 160,
+      "detail": "verified 160 jobs via greenhouse/figma"
+    },
+    {
+      "name": "Casper",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "casper"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Bank of America",
+      "original": {
+        "ats": "workday",
+        "slug": "bankofamerica"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "JPMorgan Chase",
+      "original": {
+        "ats": "workday",
+        "slug": "jpmc"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Morgan Stanley",
+      "original": {
+        "ats": "workday",
+        "slug": "morganstanley"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Goldman Sachs",
+      "original": {
+        "ats": "workday",
+        "slug": "goldmansachs"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Citi",
+      "original": {
+        "ats": "workday",
+        "slug": "citi"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Apollo Global Management",
+      "original": {
+        "ats": "workday",
+        "slug": "apollo"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Blackstone",
+      "original": {
+        "ats": "workday",
+        "slug": "blackstone"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Moody's",
+      "original": {
+        "ats": "workday",
+        "slug": "moodys"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "S&P Global",
+      "original": {
+        "ats": "workday",
+        "slug": "spglobal"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Fitch Ratings",
+      "original": {
+        "ats": "workday",
+        "slug": "fitch"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "workday: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Two Sigma",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "twosigma"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Citadel",
+      "original": {
+        "ats": "bespoke",
+        "slug": "citadel"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "bespoke: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Hudson River Trading",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "hudson-river-trading"
+      },
+      "found": true,
+      "proposed_ats": "ashby",
+      "proposed_slug": "hrt",
+      "job_count": 0,
+      "detail": "verified 0 jobs via ashby/hrt"
+    },
+    {
+      "name": "Jane Street",
+      "original": {
+        "ats": "bespoke",
+        "slug": "janestreet"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "bespoke: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "DRW",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "drw"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Progyny",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "progyny"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Veeva Systems (Crossix)",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "veeva"
+      },
+      "found": true,
+      "proposed_ats": "lever",
+      "proposed_slug": "veeva",
+      "job_count": 1045,
+      "detail": "verified 1045 jobs via lever/veeva"
+    },
+    {
+      "name": "Datavant",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "datavant"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Trilliant Health",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "trillianthealth"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Cedar",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "cedar"
+      },
+      "found": true,
+      "proposed_ats": "ashby",
+      "proposed_slug": "cedar",
+      "job_count": 3,
+      "detail": "verified 3 jobs via ashby/cedar"
+    },
+    {
+      "name": "Capsule",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "capsule"
+      },
+      "found": true,
+      "proposed_ats": "ashby",
+      "proposed_slug": "capsule",
+      "job_count": 5,
+      "detail": "verified 5 jobs via ashby/capsule"
+    },
+    {
+      "name": "Brennan Center for Justice",
+      "original": {
+        "ats": "bespoke",
+        "slug": "brennancenter"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "bespoke: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "BetaNYC",
+      "original": {
+        "ats": "bespoke",
+        "slug": "betanyc"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "bespoke: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "NYC Mayor's Office of Data Analytics (MODA)",
+      "original": {
+        "ats": "bespoke",
+        "slug": "moda"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "bespoke: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "Manhattan DA's Office",
+      "original": {
+        "ats": "bespoke",
+        "slug": "manhattanda"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "bespoke: no public slug-based API - manual apply only"
+    },
+    {
+      "name": "DataKind",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "datakind"
+      },
+      "found": false,
+      "proposed_ats": null,
+      "proposed_slug": null,
+      "job_count": null,
+      "detail": "no working board found across greenhouse/lever/ashby"
+    },
+    {
+      "name": "Civis Analytics",
+      "original": {
+        "ats": "greenhouse",
+        "slug": "civis"
+      },
+      "found": true,
+      "proposed_ats": "greenhouse",
+      "proposed_slug": "civisanalytics",
+      "job_count": 3,
+      "detail": "verified 3 jobs via greenhouse/civisanalytics"
+    }
+  ]
+}

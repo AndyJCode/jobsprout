@@ -1,0 +1,94 @@
+{
+  "summary": "Economics graduate and SEEK Program scholar (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026. Built a diabetes-risk model that surfaces high-risk populations and explains results in plain English, plus reproducible Python and SQL workflows with automated quality checks. Three years of public-facing service experience at Uniqlo.",
+  "skills": [
+    "Python",
+    "SQL",
+    "Excel",
+    "pandas",
+    "NumPy",
+    "Statistical Analysis",
+    "Hypothesis Testing",
+    "EDA",
+    "Data Cleaning",
+    "KPI Reporting",
+    "Customer Segmentation",
+    "Forecasting",
+    "Market Research",
+    "Matplotlib",
+    "Seaborn",
+    "Streamlit",
+    "Jupyter Notebook",
+    "Git/GitHub",
+    "Microeconomics",
+    "Macroeconomics",
+    "Econometrics"
+  ],
+  "recent_roles": [
+    {
+      "title": "Business Development Consulting Intern",
+      "company": "Runwei",
+      "dates": "01/2023 – 05/2023",
+      "highlights": [
+        "Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and market entry opportunities for a startup client.",
+        "Built financial projection models in Excel to estimate revenue potential and guide startup strategy.",
+        "Delivered an investor presentation using data visualization to communicate market and financial insights to a non-technical audience."
+      ]
+    },
+    {
+      "title": "Customer Experience & Sales Associate",
+      "company": "Uniqlo",
+      "dates": "08/2022 – Present",
+      "highlights": [
+        "Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product recommendations, supporting store revenue targets.",
+        "Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-volume transactions with zero discrepancies."
+      ]
+    },
+    {
+      "title": "Marketing Assistant Intern",
+      "company": "SYEP",
+      "dates": "06/2022 – 08/2022",
+      "highlights": [
+        "Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to strengthen stakeholder engagement and support funding efforts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Population Risk Analysis — Banking Customer Data",
+      "description": "Identified high-risk customer segments using pandas and matplotlib; surfaced age, geography, and account balance as the strongest positive predictors of attrition, and active membership as the strongest negative predictor, to guide targeted retention strategy.",
+      "tech_stack": [
+        "pandas",
+        "matplotlib"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Healthcare Risk Stratification — Diabetes Prediction",
+      "description": "Built a full ML pipeline predicting diabetes risk from patient health metrics; compared six predictive models and selected XGBoost with ROC-AUC of 0.8551 on the test set.",
+      "tech_stack": [
+        "XGBoost",
+        "Streamlit"
+      ],
+      "metrics": {
+        "ROC-AUC": 0.8551
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": "AI & Machine Learning Professional Certification",
+      "school": "TripleTen",
+      "date": "May 2025 – Apr 2026 (Completed)",
+      "details": "Coursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment"
+    },
+    {
+      "degree": "B.A. Economics",
+      "school": "Queens College, CUNY",
+      "date": "2019 – 2023",
+      "details": "Minor in Business & Liberal Arts | SEEK"
+    }
+  ],
+  "metrics": {},
+  "_source_file": "Resume_Public_Sector.pdf",
+  "_raw_text": "Andy Jiang\nandyjiang100@gmail.com | 555-010-0000 | New York, NY | linkedin.com/in/andy-jiang-35591a1b8 | github.com/AndyJCode\nSUMMARY\nEconomics graduate and SEEK Program scholar (Queens College, CUNY) with TripleTen's AI & Machine Learning certification,\ncompleted April 2026. Built a diabetes-risk model that surfaces high-risk populations and explains results in plain English;\nreproducible Python and SQL workflows with automated quality checks.\nSKILLS\n● Languages & Tools: Python, SQL, Excel, pandas, NumPy, Statistical Analysis, Hypothesis Testing\n● Analytical Methods: EDA, Data Cleaning, KPI Reporting, Customer Segmentation, Forecasting, Market Research\n● Visualization & Reporting: Matplotlib, Seaborn, Streamlit, Jupyter Notebook, Git/GitHub\n● Coursework Foundations: Microeconomics, Macroeconomics, Econometrics\nEXPERIENCE\nBusiness Development Consulting Intern — Runwei 01/2023 – 05/2023\n● Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and market entry\nopportunities for a startup client.\n● Built financial projection models in Excel to estimate revenue potential and guide startup strategy.\n● Delivered an investor presentation using data visualization to communicate market and financial insights to a non-\ntechnical audience.\nCustomer Experience & Sales Associate — Uniqlo 08/2022 – Present\n● Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product\nrecommendations, supporting store revenue targets.\n● Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-\nvolume transactions with zero discrepancies.\nMarketing Assistant Intern — SYEP 06/2022 – 08/2022\n● Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to strengthen\nstakeholder engagement and support funding efforts.\nSELECTED PROJECTS\nPopulation Risk Analysis — Banking Customer Data 08/2025\n● Identified high-risk customer segments using pandas and matplotlib; surfaced age, geography, and account balance as\nthe strongest positive predictors of attrition, and active membership as the strongest negative predictor, to guide\ntargeted retention strategy.\n● Compared Logistic Regression, Decision Tree, and Random Forest classifiers; addressed 9% missing values and class\nimbalance; selected Random Forest as the strongest of the three models on held-out data.\nHealthcare Risk Stratification — Diabetes Prediction 04/2026\n● Built a full ML pipeline predicting diabetes risk from patient health metrics; compared six predictive models and\nselected XGBoost with ROC-AUC of 0.8551 on the test set.\n● Deployed an interactive Streamlit dashboard with plain-English LLM-generated explanations so non-technical\nstakeholders could understand each prediction.\nEDUCATION\nTripleTen — AI & Machine Learning Professional Certification (9 mo.) Completed 04/2026\nCoursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment\nQueens College, CUNY — B.A. Economics, Minor in Business & Liberal Arts | SEEK 2019 – 2023"
+}

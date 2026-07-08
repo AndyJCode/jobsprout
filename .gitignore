@@ -1,0 +1,73 @@
+# Secrets — never commit
+.env
+.env.local
+*.key
+*.pem
+
+# Data — personal, not for git
+data/jobsprout.db
+data/jobsprout.db-journal
+data/jobs/
+data/applications/
+data/resumes/*.docx
+data/resumes/*.pdf
+data/resumes/_backup_pre_date_fix/
+data/resumes/_backup_pre_gpa_fix/
+data/resumes/_backup_pre_content_fix/
+data/resume_facts/_backup_pre_gpa_fix/
+data/cookies/
+qdrant_storage/
+
+# Browser profile — live session cookies + logged-in auth, NEVER commit
+data/.chrome_profile/
+
+# Personal data — PII + LinkedIn self-sync snapshots, local only
+data/applicant_profile.json
+data/voice_anchors/linkedin_current.json
+data/voice_anchors/linkedin_manual_*.json
+
+# Runtime-mutable local config — the Settings page (ui/pages/5_Settings.py)
+# rewrites this at runtime, so it churns in git. The app auto-creates it from
+# DEFAULTS on first run; data/user_preferences.example.json documents the shape.
+data/user_preferences.json
+
+# Backups / scratch
+*.bak
+*.backup.json
+
+# Stray sandbox output duplicate (contains resume PDFs + cover letters)
+mnt/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Playwright
+playwright-report/
+test-results/
+.playwright/
+
+# Logs
+*.log
+logs/
+data/company_verify_cache.json
+data/model_compare/

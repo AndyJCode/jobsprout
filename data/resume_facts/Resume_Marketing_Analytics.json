@@ -1,0 +1,103 @@
+{
+  "summary": "Economics graduate (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026. Hands-on marketing analytics across customer segmentation, churn analysis, and sales forecasting projects, plus SYEP experience promoting youth programs. Uses SQL, Python, and Excel to connect campaign and customer data to the KPIs teams track.",
+  "skills": [
+    "SQL",
+    "Python",
+    "Excel (advanced)",
+    "pandas",
+    "NumPy",
+    "Jupyter Notebook",
+    "Git/GitHub",
+    "KPI Reporting",
+    "Customer Segmentation",
+    "A/B Testing concepts",
+    "Forecasting",
+    "Market Research",
+    "Hypothesis Testing",
+    "Matplotlib",
+    "Seaborn",
+    "Streamlit",
+    "Data Cleaning",
+    "Feature Engineering",
+    "scikit-learn",
+    "XGBoost",
+    "Predictive Modeling",
+    "Time Series"
+  ],
+  "recent_roles": [
+    {
+      "title": "Customer Experience & Sales Associate",
+      "company": "Uniqlo",
+      "dates": "08/2022 – Present",
+      "highlights": [
+        "Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product recommendations, supporting store revenue targets.",
+        "Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-volume transactions with zero discrepancies."
+      ]
+    },
+    {
+      "title": "Business Development Consulting Intern",
+      "company": "Runwei",
+      "dates": "01/2023 – 05/2023",
+      "highlights": [
+        "Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and customer acquisition opportunities.",
+        "Built financial projection models in Excel and delivered an investor presentation translating market and financial insights into clear visual recommendations."
+      ]
+    },
+    {
+      "title": "Marketing Assistant Intern",
+      "company": "SYEP",
+      "dates": "06/2022 – 08/2022",
+      "highlights": [
+        "Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to strengthen stakeholder engagement."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Customer Churn & Segmentation — Banking Dataset",
+      "description": "Identified high-risk customer segments using pandas and matplotlib; surfaced age, geography, and account balance as the strongest positive predictors of churn, and active membership as the strongest negative predictor, to inform targeted retention campaigns.",
+      "tech_stack": [
+        "pandas",
+        "matplotlib"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Video Game Sales Analysis & Market Forecasting",
+      "description": "Analyzed historical sales across platforms, genres, and regions to identify success drivers and forecast forward-year market trends, informing platform and marketing strategy.",
+      "tech_stack": [
+        "matplotlib",
+        "seaborn"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Diabetes Risk Prediction — Interactive Stakeholder Dashboard",
+      "description": "Built a Streamlit dashboard surfacing model predictions with LLM-generated plain-English explanations, making technical output accessible for non-technical decision-makers.",
+      "tech_stack": [
+        "Streamlit",
+        "XGBoost"
+      ],
+      "metrics": {
+        "ROC-AUC": 0.8551
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": "AI & Machine Learning Professional Certification",
+      "school": "TripleTen",
+      "date": "May 2025 – Apr 2026 (Completed)",
+      "details": "Coursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment"
+    },
+    {
+      "degree": "B.A. Economics",
+      "school": "Queens College, CUNY",
+      "date": "2019 – 2023",
+      "details": "Minor in Business & Liberal Arts | SEEK"
+    }
+  ],
+  "metrics": {},
+  "_source_file": "Resume_Marketing_Analytics.pdf",
+  "_raw_text": "Andy Jiang\nandyjiang100@gmail.com | 555-010-0000 | New York, NY | linkedin.com/in/andy-jiang-35591a1b8 | github.com/AndyJCode\nSUMMARY\nEconomics graduate (Queens College, CUNY) with TripleTen's AI & ML certification, completed April 2026. Marketing\nanalytics across segmentation, churn, and forecasting in SQL, Python, and Excel.\nSKILLS\n● Languages & Tools: SQL, Python, Excel (advanced), pandas, NumPy, Jupyter Notebook, Git/GitHub\n● Marketing Analytics: KPI Reporting, Customer Segmentation, A/B Testing concepts, Forecasting, Market Research,\nHypothesis Testing\n● Visualization & Data Prep: Matplotlib, Seaborn, Streamlit, Data Cleaning, Feature Engineering\n● Modeling: scikit-learn, XGBoost, Predictive Modeling, Time Series\nANALYTICS PROJECTS\nCustomer Churn & Segmentation — Banking Dataset 08/2025\n● Identified high-risk customer segments using pandas and matplotlib; surfaced age, geography, and account balance as\nthe strongest positive predictors of churn, and active membership as the strongest negative predictor, to inform\ntargeted retention campaigns.\n● Compared Logistic Regression, Decision Tree, and Random Forest classifiers; addressed 9% missing values and class\nimbalance; selected Random Forest as the strongest of the three models on held-out data.\nVideo Game Sales Analysis & Market Forecasting 07/2025\n● Analyzed historical sales across platforms, genres, and regions to identify success drivers and forecast forward-year\nmarket trends, informing platform and marketing strategy.\n● Tested statistical hypotheses on user vs. expert review correlations and built regional market profiles using matplotlib\nand seaborn.\nDiabetes Risk Prediction — Interactive Stakeholder Dashboard 04/2026\n● Built a Streamlit dashboard surfacing model predictions with LLM-generated plain-English explanations, making\ntechnical output accessible for non-technical decision-makers. Selected XGBoost with ROC-AUC of 0.8551.\nEXPERIENCE\nCustomer Experience & Sales Associate — Uniqlo 08/2022 – Present\n● Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product\nrecommendations, supporting store revenue targets.\n● Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-\nvolume transactions with zero discrepancies.\nBusiness Development Consulting Intern — Runwei 01/2023 – 05/2023\n● Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and customer\nacquisition opportunities.\n● Built financial projection models in Excel and delivered an investor presentation translating market and financial\ninsights into clear visual recommendations.\nMarketing Assistant Intern — SYEP 06/2022 – 08/2022\n● Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to strengthen\nstakeholder engagement.\nEDUCATION\nTripleTen — AI & Machine Learning Professional Certification (9 mo.) Completed 04/2026\nCoursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment\nQueens College, CUNY — B.A. Economics, Minor in Business & Liberal Arts | SEEK 2019 – 2023"
+}

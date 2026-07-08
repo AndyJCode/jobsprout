@@ -1,0 +1,19 @@
+{
+  "tech_stack": [
+    "Python",
+    "MLflow",
+    "Evidently",
+    "pytest",
+    "DVC"
+  ],
+  "key_metrics": {},
+  "problem_solved": "This project demonstrates a complete ML pipeline for heart disease prediction.",
+  "architecture_summary": "The project includes data preprocessing, model training, experiment tracking with MLflow, drift monitoring with Evidently, and automated testing. It uses Python as the primary language and YAML for configuration files.",
+  "last_updated": "2026-04-10",
+  "_repo_name": "Complete-MLOps-Pipeline",
+  "_repo_url": "https://github.com/AndyJCode/Complete-MLOps-Pipeline",
+  "_description": "",
+  "_language": "Python",
+  "_pushed_at": "2026-04-10T20:23:56Z",
+  "_readme_chars": 1589
+}

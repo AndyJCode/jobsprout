@@ -1,0 +1,331 @@
+# JobSprout Model Registry
+#
+# This is the single source of truth for which AI model handles which task.
+# Want to swap a model? Edit the relevant line below, then run:
+#   uv run python scripts/validate_models.py
+#
+# That script will:
+#   1. Verify the new model is available (auto-pulls via Ollama if not)
+#   2. Run a smoke test to confirm it loads and responds
+#   3. Compare its output shape to the previous model for compatibility
+#   4. Update agent caches
+#
+# After validation passes, restart Streamlit. No code changes needed.
+
+version: "2026-05-16"
+
+# ─────────────────────────────────────────────────────────────
+# CURRENT PRODUCTION MODELS (what JobSprout actively uses)
+# ─────────────────────────────────────────────────────────────
+production:
+
+  # Writer: generates cover letters, LinkedIn notes, application answers
+  # Most important model — voice quality depends on this
+  writer:
+    model: "qwen3:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 10
+    prompt_format: "qwen"
+    output_validator: "default"
+    notes: "CLAUDE.md initial-production writer. ~14B, much faster than mistral-small:24b (which was ~17 min/draft). Already pulled."
+
+  # Extractor: parses job descriptions into structured JSON
+  # Lower stakes — accuracy on JSON shape matters more than prose quality
+  extractor:
+    model: "qwen2.5-coder:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 9
+    prompt_format: "qwen"
+    output_validator: "json_strict"
+    notes: "Reliable structured JSON output. Don't swap to a non-coder model without testing."
+
+  # Embeddings: converts text to vectors for similarity search
+  # Used for: resume facets, JD matching, voice anchor retrieval
+  embedder:
+    model: "bge-m3"
+    runtime: "ollama"
+    context_window: 8192
+    embedding_dim: 1024
+    vram_required_gb: 1.2
+    notes: "Top open-source MTEB scorer. Multilingual. Supports dense + sparse + multi-vector."
+
+  # Matcher: ranks jobs by fit, produces match explanations
+  # Same as writer in current setup, but kept separate so you can specialize later
+  matcher:
+    model: "qwen3:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 10
+    prompt_format: "qwen"
+    output_validator: "default"
+    notes: "Currently same as writer. Could specialize to a smaller faster model in the future."
+
+  # Outreach: drafts LinkedIn connection notes (<280 chars) in Real Andy's voice.
+  # Short outputs, so routed to qwen3:14b (the SAME model the matcher already
+  # uses) — it fits VRAM and stays fast; note drafting doesn't need the heavier
+  # writer model. Swap it later via the candidates section + validate_models.py
+  # if the note voice ever feels off.
+  outreach:
+    model: "qwen3:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 10
+    prompt_format: "qwen"
+    output_validator: "default"
+    notes: "LinkedIn note drafting. Short outputs; qwen3:14b is fast and fits VRAM."
+
+  # Judge: ADVISORY voice check on finished cover-letter drafts. Compares the
+  # draft against data/voice_anchors/real_samples/ and scores 1-10 how much it
+  # sounds like Andy. Never blocks generation — the score + issues are logged
+  # and shown next to the quality report. Same model as writer/matcher so no
+  # extra VRAM or model-swap cost.
+  judge:
+    model: "qwen3:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 10
+    prompt_format: "qwen"
+    output_validator: "default"
+    notes: "Voice judge (advisory). Short JSON verdicts; shares the writer model."
+
+  # Resume tailor: rewrites ONLY the résumé summary line to surface the JD's
+  # keywords using skills Andy genuinely has (skills are reordered
+  # deterministically, not generated). Output is hard-validated — no skill the
+  # JD wants but Andy lacks, no invented numbers — else it falls back to the
+  # original summary. Short generations; shares the writer model.
+  resume:
+    model: "qwen3:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 10
+    prompt_format: "qwen"
+    output_validator: "default"
+    notes: "Résumé summary tailoring. Short, hard-validated; shares the writer model."
+
+# ─────────────────────────────────────────────────────────────
+# CLOUD MODELS (used only when Premium ⭐ is enabled)
+# ─────────────────────────────────────────────────────────────
+cloud:
+
+  premium_writer:
+    model: "claude-sonnet-4"
+    runtime: "anthropic"
+    context_window: 200000
+    prompt_format: "claude"
+    output_validator: "default"
+    enabled_by: "ANTHROPIC_API_KEY env var"
+    notes: "Default cloud model. Currently disabled (no API key)."
+
+  ultra_premium_writer:
+    model: "claude-opus-4-7"
+    runtime: "anthropic"
+    context_window: 200000
+    prompt_format: "claude"
+    output_validator: "default"
+    enabled_by: "ANTHROPIC_API_KEY env var + user-clicked Premium ⭐ button"
+    notes: "Opus 4.7 for dream-job applications. Currently disabled."
+
+# ─────────────────────────────────────────────────────────────
+# CANDIDATE MODELS (tested and ready to swap into production)
+# ─────────────────────────────────────────────────────────────
+# To swap a candidate into production, copy its block into the production
+# section above (replacing the relevant role), then run validate_models.py.
+candidates:
+
+  qwen3_14b:
+    model: "qwen3:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 10
+    prompt_format: "qwen"
+    output_validator: "default"
+    suitable_for: ["writer", "matcher", "outreach", "judge"]
+    notes: "CLAUDE.md initial-production writer. ~14B, much faster than mistral-small:24b (which was ~17 min/draft). Already pulled."
+
+  qwen3.5_14b:
+    model: "qwen3.5:14b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 10
+    prompt_format: "qwen"
+    output_validator: "default"
+    suitable_for: ["writer", "matcher", "outreach"]
+    notes: "Successor to qwen3:14b. Test before swapping in."
+
+  qwen3_32b:
+    model: "qwen3:32b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 19
+    prompt_format: "qwen"
+    output_validator: "default"
+    suitable_for: ["writer", "outreach"]
+    notes: "Larger model. Won't fit RX 9070 XT 16GB at Q4 — needs CPU offload. Slow but higher quality."
+
+  gpt_oss_20b:
+    model: "gpt-oss:20b"
+    runtime: "ollama"
+    context_window: 60000
+    quantization: "Q4_K_M"
+    vram_required_gb: 12
+    prompt_format: "openai_chat"
+    output_validator: "default"
+    suitable_for: ["matcher", "judge"]
+    notes: >-
+      NOT suitable for writer/outreach. A/B'd 2026-06-12 (job #22299): gpt-oss
+      always emits a separate reasoning channel and IGNORES Ollama's think=False
+      flag, so on long generations (cover letters, num_predict~900) the reasoning
+      eats the token budget and `content` comes back EMPTY. Short prompts work
+      fine (smoke test: 193-char answer + 446-char hidden thinking). Slower than
+      qwen3:14b here too (459s vs 114s, empty vs 391 words). Usable only for
+      short structured outputs (matcher scores, judge verdicts). To use as a
+      writer, ollama_client would need to handle the harmony reasoning channel /
+      raise the answer budget. For a writer UPGRADE, try qwen3.5:14b first
+      (same family, respects think=False).
+
+  llama4_scout:
+    model: "llama4:scout"
+    runtime: "ollama"
+    context_window: 1000000
+    quantization: "Q4_K_M"
+    vram_required_gb: 14
+    prompt_format: "llama4"
+    output_validator: "default"
+    suitable_for: ["writer", "matcher", "extractor", "outreach"]
+    notes: "Massive context. Useful if you want to feed entire company career pages."
+
+  mistral_small_3.2:
+    model: "mistral-small:24b"
+    runtime: "ollama"
+    context_window: 32768
+    quantization: "Q4_K_M"
+    vram_required_gb: 14
+    prompt_format: "mistral"
+    output_validator: "default"
+    suitable_for: ["writer", "outreach"]
+    notes: "Strong writing quality. Test if Qwen voice feels off."
+
+  phi4_14b:
+    model: "phi4:14b"
+    runtime: "ollama"
+    context_window: 16384
+    quantization: "Q4_K_M"
+    vram_required_gb: 9
+    prompt_format: "phi"
+    output_validator: "default"
+    suitable_for: ["extractor"]
+    notes: "Excellent instruction-following. Top pick if extractor JSON output gets unreliable."
+
+  nomic_embed_v2:
+    model: "nomic-embed-text:v2"
+    runtime: "ollama"
+    context_window: 8192
+    embedding_dim: 768
+    vram_required_gb: 0.5
+    suitable_for: ["embedder"]
+    notes: "Smaller embedding model. CPU-friendly. Fallback if bge-m3 has issues."
+
+  mxbai_embed:
+    model: "mxbai-embed-large"
+    runtime: "ollama"
+    context_window: 512
+    embedding_dim: 1024
+    vram_required_gb: 0.7
+    suitable_for: ["embedder"]
+    notes: "Alternative embedding. Slightly worse on MTEB than bge-m3. Kept for testing."
+
+# ─────────────────────────────────────────────────────────────
+# PROMPT FORMATS — how each model wants its input structured
+# ─────────────────────────────────────────────────────────────
+prompt_formats:
+
+  qwen:
+    system_template: "<|im_start|>system\n{system}<|im_end|>"
+    user_template: "<|im_start|>user\n{user}<|im_end|>"
+    assistant_template: "<|im_start|>assistant\n{assistant}<|im_end|>"
+    completion_starter: "<|im_start|>assistant\n"
+    stop_tokens: ["<|im_end|>"]
+
+  openai_chat:
+    # OpenAI-compatible chat format (gpt-oss, most modern models support this)
+    use_chat_messages: true     # tell the client library to use messages= not prompt=
+    stop_tokens: []
+
+  llama4:
+    # Llama 4 uses a similar chat template
+    use_chat_messages: true
+    stop_tokens: ["<|eot|>"]
+
+  mistral:
+    system_template: "[INST] <<SYS>>\n{system}\n<</SYS>>\n\n"
+    user_template: "{user} [/INST]"
+    assistant_template: "{assistant}"
+    stop_tokens: ["[INST]", "</s>"]
+
+  phi:
+    system_template: "<|system|>\n{system}<|end|>"
+    user_template: "<|user|>\n{user}<|end|>"
+    assistant_template: "<|assistant|>\n{assistant}<|end|>"
+    completion_starter: "<|assistant|>\n"
+    stop_tokens: ["<|end|>"]
+
+  claude:
+    # Anthropic SDK handles formatting natively
+    use_anthropic_messages: true
+    stop_tokens: []
+
+# ─────────────────────────────────────────────────────────────
+# OUTPUT VALIDATORS — how to check a model's output is well-formed
+# ─────────────────────────────────────────────────────────────
+output_validators:
+
+  default:
+    # Just checks non-empty response
+    min_length_chars: 50
+    max_length_chars: 10000
+    reject_on_refusal_phrases:
+      - "I cannot"
+      - "I am unable to"
+      - "As an AI"
+
+  json_strict:
+    # For extractor — must parse as valid JSON matching Pydantic schema
+    require_json_parse: true
+    require_schema_match: true
+    on_parse_fail: "retry_with_fix_prompt"
+    max_retries: 2
+
+# ─────────────────────────────────────────────────────────────
+# SWAP HISTORY — append-only log of model changes
+# ─────────────────────────────────────────────────────────────
+# Don't edit by hand — scripts/validate_models.py writes here on every swap.
+swap_history:
+  - date: "2026-05-16"
+    role: "writer"
+    from: null
+    to: "qwen3:14b"
+    reason: "Initial setup"
+    validator_passed: true
+  - date: "2026-05-19"
+    role: "writer"
+    from: "qwen3:14b"
+    to: "mistral-small:24b"
+    reason: "stronger prose quality vs qwen3:14b"
+    validator_passed: true
+  - date: "2026-06-01"
+    role: "writer"
+    from: "mistral-small:24b"
+    to: "qwen3:14b"
+    reason: "faster drafts; mistral-small:24b was ~17min/draft and polish doubled it"
+    validator_passed: true

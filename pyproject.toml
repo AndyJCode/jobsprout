@@ -1,0 +1,61 @@
+[project]
+name = "jobsprout"
+version = "0.1.0"
+description = "Local AI job search agent with voice-matched cover letters"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "pydantic-ai>=0.1",
+    "langgraph>=0.2",
+    "qdrant-client>=1.9",
+    "streamlit>=1.35",
+    "structlog>=24.1",
+    "python-docx>=1.1",
+    "keyring>=25.2",
+    "playwright>=1.44",
+    "beautifulsoup4>=4.12",
+    "anthropic>=0.49",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "pdfplumber>=0.11",
+    "reportlab>=4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.15",
+]
+
+[tool.ruff]
+target-version = "py312"
+# Long help-text / prose strings in the UI push past any sane limit; the
+# code itself wraps at ~80. Lint everything that catches real bugs instead.
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "SIM", "UP"]
+ignore = [
+    "E501",   # line length — prose-heavy UI strings; not worth the churn
+    "E402",   # sys.path.insert before imports is the house pattern in scripts/ui
+    "SIM105", # explicit try/except over contextlib.suppress (house style:
+              # "never silently swallow" — the explicit form shows intent)
+    "SIM102", # nested ifs often read clearer with per-level comments
+    "SIM108", # ternary-vs-if is a judgment call, not a defect
+    "UP042",  # str+Enum -> StrEnum changes str()/format() output; the current
+              # mixin form is deliberate and works
+]
+
+[tool.ruff.lint.per-file-ignores]
+# One-off QA drivers + demo scripts: allow compact statements.
+"scripts/_verify_*.py" = ["E701", "E702", "E741"]
+"scripts/demo_*.py" = ["E701", "E702"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["agents"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

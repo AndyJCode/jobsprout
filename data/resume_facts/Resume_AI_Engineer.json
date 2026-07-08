@@ -1,0 +1,120 @@
+{
+  "summary": "AI/ML engineer with a BA in Economics (Queens College, CUNY) and TripleTen's 9-month AI & Machine Learning certification, completed April 2026. Built four end-to-end ML projects: churn prediction, sales forecasting, a diabetes-risk model with a plain-English LLM assistant, and a heart-disease pipeline with experiment tracking, automated tests, and drift monitoring. Ships models in Python with scikit-learn, XGBoost, TensorFlow, and PyTorch, deploying with MLflow, Docker, and CI/CD.",
+  "skills": [
+    "Deep Learning & AI: TensorFlow, Keras, PyTorch, Neural Networks, Computer Vision, NLP (NLTK), LLMs, HuggingFace",
+    "ML Modeling: scikit-learn, XGBoost, LightGBM, Supervised & Unsupervised Learning, Time Series, Feature Engineering, EDA",
+    "MLOps & Deployment: MLflow, DVC, Evidently, Docker, Kubernetes, AWS, Flask/FastAPI, Streamlit, GitHub Actions, Pytest, CI/CD",
+    "Languages & Tools: Python, SQL, Bash, Git/GitHub, Jupyter, pandas, NumPy, Matplotlib, Seaborn"
+  ],
+  "recent_roles": [
+    {
+      "title": "Customer Experience & Sales Associate",
+      "company": "Uniqlo",
+      "dates": "08/2022 – Present",
+      "highlights": [
+        "Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product recommendations, supporting store revenue targets.",
+        "Delivered service to 1,000+ customers during peak season; processed high-volume transactions with zero discrepancies."
+      ]
+    },
+    {
+      "title": "Business Development Consulting Intern",
+      "company": "Runwei",
+      "dates": "01/2023 – 05/2023",
+      "highlights": [
+        "Conducted a 7-competitor market analysis with tech stack evaluations to uncover innovation gaps; built financial projection models in Excel to estimate revenue potential.",
+        "Designed a marketing plan from competitor data and delivered an investor presentation using data visualization to communicate insights."
+      ]
+    },
+    {
+      "title": "Marketing Assistant Intern",
+      "company": "SYEP",
+      "dates": "06/2022 – 08/2022",
+      "highlights": [
+        "Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to support funding efforts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Diabetes Risk Prediction & LLM Assistant",
+      "description": "Engineered an end-to-end ML pipeline predicting diabetes risk; applied KNN imputation and feature scaling to mitigate bias, evaluated 6 models (XGBoost, Random Forest, Neural Network, etc.), achieving top ROC-AUC of 0.85.",
+      "tech_stack": [
+        "Python",
+        "scikit-learn",
+        "MLflow",
+        "DVC",
+        "Streamlit",
+        "Docker"
+      ],
+      "metrics": {
+        "ROC-AUC": "0.85"
+      }
+    },
+    {
+      "name": "Heart Disease MLOps",
+      "description": "Built a production-ready ML pipeline managing the full lifecycle from data ingestion to automated evaluation; used DVC for dataset/model versioning and MLflow for parameter and metric tracking.",
+      "tech_stack": [
+        "Python",
+        "DVC",
+        "MLflow",
+        "Evidently",
+        "GitHub Actions",
+        "Pytest"
+      ],
+      "metrics": {
+        "Feature/Target Drift Detection": "Implemented"
+      }
+    },
+    {
+      "name": "Customer Churn Prediction",
+      "description": "Trained Decision Tree, Random Forest, and Logistic Regression on banking data in scikit-learn; applied mean imputation for 9% missing values and addressed class imbalance.",
+      "tech_stack": [
+        "Python",
+        "scikit-learn",
+        "pandas",
+        "matplotlib"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Video Game Sales Forecasting",
+      "description": "Cleaned and feature-engineered historical sales data in pandas to forecast 2017 market trends and identify success drivers across regions.",
+      "tech_stack": [
+        "Python",
+        "pandas",
+        "matplotlib",
+        "seaborn"
+      ],
+      "metrics": {
+        "User/Expert Score Correlations": "Measured"
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": "AI & Machine Learning Professional Certification",
+      "school": "TripleTen",
+      "date": "May 2025 – Apr 2026 (Completed)",
+      "details": "Coursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment"
+    },
+    {
+      "degree": "B.A. Economics",
+      "school": "Queens College, CUNY",
+      "date": "2019 – 2023",
+      "details": "Minor in Business & Liberal Arts"
+    }
+  ],
+  "metrics": {
+    "Inventory Turnover Analysis": "Implemented",
+    "Customer Service During Peak Season": "Delivered to 1,000+ customers with zero discrepancies",
+    "Market Analysis Competitors": "Conducted a 7-competitor market analysis",
+    "Financial Projections": "Built in Excel",
+    "Marketing Plan Design": "Designed from competitor data",
+    "Investor Presentation": "Delivered using data visualization",
+    "Project Workflow Tracking": "Tracked workflows",
+    "Outreach Campaigns": "Ran outreach campaigns",
+    "Structured Sponsor Database": "Built in Excel"
+  },
+  "_source_file": "Resume_AI_Engineer.pdf",
+  "_raw_text": "Andy Jiang\nandyjiang100@gmail.com | 555-010-0000 | New York, NY | linkedin.com/in/andy-jiang-35591a1b8 | github.com/AndyJCode\nSUMMARY\nAI/ML Engineer with a BA in Economics (Queens College, CUNY) and TripleTen's 9-month AI & Machine Learning certification,\ncompleted April 2026. Built four end-to-end ML projects, including a diabetes-risk model with a plain-English LLM assistant and a\nheart-disease pipeline with experiment tracking, automated tests, and drift monitoring. Ships models in Python with scikit-learn,\nXGBoost, TensorFlow, and PyTorch, deploying with MLflow, Docker, and CI/CD.\nSKILLS\n• Deep Learning & AI: TensorFlow, Keras, PyTorch, Neural Networks, Computer Vision, NLP (NLTK), LLMs, HuggingFace\n• ML Modeling: scikit-learn, XGBoost, LightGBM, Supervised & Unsupervised Learning, Time Series, Feature Engineering, EDA\n• MLOps & Deployment: MLflow, DVC, Evidently, Docker, Kubernetes, AWS, Flask/FastAPI, Streamlit, GitHub Actions, Pytest,\nCI/CD\n• Languages & Tools: Python, SQL, Bash, Git/GitHub, Jupyter, pandas, NumPy, Matplotlib, Seaborn\nDATA SCIENCE & ML PROJECTS\nDiabetes Risk Prediction & LLM Assistant 04/2026\n• Engineered an end-to-end ML pipeline predicting diabetes risk; applied KNN imputation and feature scaling to mitigate bias,\nevaluated 6 models (XGBoost, Random Forest, Neural Network, etc.), achieving top ROC-AUC of 0.85.\n• Implemented MLOps with MLflow for experiment tracking and DVC for data/model versioning; automated drift detection\ngenerating HTML health reports.\n• Deployed real-time inference via Streamlit + Docker, integrating a two-stage LLM pattern for clinical feature extraction and\nplain-English result explanation.\nHeart Disease MLOps 03/2026\n• Built a production-ready ML pipeline managing the full lifecycle from data ingestion to automated evaluation; used DVC for\ndataset/model versioning and MLflow for parameter and metric tracking.\n• Implemented Evidently for feature/target drift detection, generating reports against evolving distributions to flag retraining\ntriggers.\n• Designed a CI/CD workflow with GitHub Actions and Pytest enforcing code quality and running automated unit tests on every\npush.\nCustomer Churn Prediction 08/2025\n• Trained Decision Tree, Random Forest, and Logistic Regression on banking data in scikit-learn; applied mean imputation for 9%\nmissing values and addressed class imbalance.\n• Tuned hyperparameters across the three models and selected Random Forest as the strongest performer on held-out data.\n• Built a reproducible pandas + matplotlib pipeline to identify churn drivers — age, geography, and balance as strongest positive\npredictors; active membership as strongest negative.\nVideo Game Sales Forecasting 07/2025\n• Cleaned and feature-engineered historical sales data in pandas to forecast 2017 market trends and identify success drivers\nacross regions.\n• Tested statistical hypotheses and measured user/expert score correlations using matplotlib and seaborn to guide marketing\nstrategy.\nEXPERIENCE\nCustomer Experience & Sales Associate — Uniqlo 08/2022 – Present\n• Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product recommendations,\nsupporting store revenue targets.\n• Delivered service to 1,000+ customers during peak season; processed high-volume transactions with zero discrepancies.\nBusiness Development Consulting Intern — Runwei 01/2023 – 05/2023\n• Conducted a 7-competitor market analysis with tech stack evaluations to uncover innovation gaps; built financial projection\nmodels in Excel to estimate revenue potential.\n• Designed a marketing plan from competitor data and delivered an investor presentation using data visualization to\ncommunicate insights.\nMarketing Assistant Intern — SYEP 06/2022 – 08/2022\n• Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to support funding efforts.\nEDUCATION\nTripleTen — AI & Machine Learning Professional Certification (9 mo.) Completed 04/2026\nCoursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment\nQueens College, CUNY — B.A. Economics, Minor in Business & Liberal Arts | SEEK 2019 – 2023"
+}

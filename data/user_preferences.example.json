@@ -1,0 +1,36 @@
+{
+  "location_buckets": {
+    "NYC": [
+      "new york",
+      "nyc"
+    ],
+    "Remote": [
+      "remote"
+    ],
+    "Hybrid": [
+      "hybrid"
+    ]
+  },
+  "senior_keywords": [
+    "senior",
+    "staff",
+    "principal",
+    "lead",
+    "director",
+    "manager",
+    "head of",
+    " iii",
+    " iv"
+  ],
+  "junior_keywords": [
+    "junior",
+    "jr.",
+    "entry",
+    "early career",
+    "new grad",
+    "graduate",
+    "internship"
+  ],
+  "max_years_experience": null,
+  "employment_types": []
+}

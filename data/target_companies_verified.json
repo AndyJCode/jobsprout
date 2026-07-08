@@ -1,0 +1,1067 @@
+{
+  "version": "2026-05-16",
+  "notes": "ATS field: greenhouse | lever | ashby | workday | bespoke. status: verified|inferred. JobSprout's first indexer run should hit each board URL and confirm; mark ats_unverified=true if 404.",
+  "_owner": "Andy Jiang",
+  "_total_companies": 56,
+  "buckets": {
+    "ai_ml_companies": [
+      {
+        "name": "Anthropic",
+        "ats": "greenhouse",
+        "slug": "anthropic",
+        "status": "verified",
+        "fit": "AI_ML_ENGINEER",
+        "stretch": true,
+        "nyc_office": true,
+        "url": "https://job-boards.greenhouse.io/anthropic",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 408,
+          "method": "greenhouse",
+          "detail": "408 open postings",
+          "checked_at": "2026-05-17T19:43:06.204395+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "OpenAI",
+        "ats": "greenhouse",
+        "slug": "openai",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "stretch": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:09.094487+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Scale AI",
+        "ats": "greenhouse",
+        "slug": "scaleai",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 181,
+          "method": "greenhouse",
+          "detail": "181 open postings",
+          "checked_at": "2026-05-17T19:43:12.121287+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Hugging Face",
+        "ats": "lever",
+        "slug": "huggingface",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "lever",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:12.611434+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Cohere",
+        "ats": "ashby",
+        "slug": "cohere",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 128,
+          "method": "ashby",
+          "detail": "128 open postings",
+          "checked_at": "2026-05-17T19:43:12.926509+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Mistral AI",
+        "ats": "ashby",
+        "slug": "mistral",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 178,
+          "method": "ashby",
+          "detail": "178 open postings",
+          "checked_at": "2026-05-17T19:43:15.945308+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Together AI",
+        "ats": "ashby",
+        "slug": "togetherai",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "ashby",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:18.843572+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Perplexity",
+        "ats": "ashby",
+        "slug": "perplexity",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 62,
+          "method": "ashby",
+          "detail": "62 open postings",
+          "checked_at": "2026-05-17T19:43:21.889707+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Runway",
+        "ats": "ashby",
+        "slug": "runway",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 4,
+          "method": "ashby",
+          "detail": "4 open postings",
+          "checked_at": "2026-05-17T19:43:24.842511+00:00"
+        },
+        "ats_unverified": false
+      }
+    ],
+    "nyc_tech_data": [
+      {
+        "name": "Datadog",
+        "ats": "greenhouse",
+        "slug": "datadog",
+        "status": "verified",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 409,
+          "method": "greenhouse",
+          "detail": "409 open postings",
+          "checked_at": "2026-05-17T19:43:25.120116+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "MongoDB",
+        "ats": "greenhouse",
+        "slug": "mongodb",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 417,
+          "method": "greenhouse",
+          "detail": "417 open postings",
+          "checked_at": "2026-05-17T19:43:28.117931+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Squarespace",
+        "ats": "greenhouse",
+        "slug": "squarespace",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 27,
+          "method": "greenhouse",
+          "detail": "27 open postings",
+          "checked_at": "2026-05-17T19:43:31.101143+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Etsy",
+        "ats": "greenhouse",
+        "slug": "etsy",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:34.079863+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Peloton",
+        "ats": "workday",
+        "slug": "peloton",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:34.080017+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Warby Parker",
+        "ats": "greenhouse",
+        "slug": "warbyparker",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:37.104085+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Spotify",
+        "ats": "greenhouse",
+        "slug": "spotify",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_office": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:40.104584+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Ramp",
+        "ats": "ashby",
+        "slug": "ramp",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 113,
+          "method": "ashby",
+          "detail": "113 open postings",
+          "checked_at": "2026-05-17T19:43:40.400712+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Brex",
+        "ats": "ashby",
+        "slug": "brex",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "ashby",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:43.345470+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Plaid",
+        "ats": "greenhouse",
+        "slug": "plaid",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_office": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:43.583798+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Stripe",
+        "ats": "greenhouse",
+        "slug": "stripe",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 485,
+          "method": "greenhouse",
+          "detail": "485 open postings",
+          "checked_at": "2026-05-17T19:43:46.602207+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Notion",
+        "ats": "ashby",
+        "slug": "notion",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 140,
+          "method": "ashby",
+          "detail": "140 open postings",
+          "checked_at": "2026-05-17T19:43:46.916812+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Linear",
+        "ats": "ashby",
+        "slug": "linear",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 23,
+          "method": "ashby",
+          "detail": "23 open postings",
+          "checked_at": "2026-05-17T19:43:49.841540+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Figma",
+        "ats": "lever",
+        "slug": "figma",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_office": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "lever",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:50.321567+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Casper",
+        "ats": "greenhouse",
+        "slug": "casper",
+        "status": "inferred",
+        "fit": "TECH_DATA",
+        "nyc_hq": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:50.571565+00:00"
+        },
+        "ats_unverified": true
+      }
+    ],
+    "finance_credit_research": [
+      {
+        "name": "Bank of America",
+        "ats": "workday",
+        "slug": "bankofamerica",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "note": "High-volume credit research analyst pipeline",
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571694+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "JPMorgan Chase",
+        "ats": "workday",
+        "slug": "jpmc",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571736+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Morgan Stanley",
+        "ats": "workday",
+        "slug": "morganstanley",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571769+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Goldman Sachs",
+        "ats": "workday",
+        "slug": "goldmansachs",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571799+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Citi",
+        "ats": "workday",
+        "slug": "citi",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571827+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Apollo Global Management",
+        "ats": "workday",
+        "slug": "apollo",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571852+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Blackstone",
+        "ats": "workday",
+        "slug": "blackstone",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571937+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Moody's",
+        "ats": "workday",
+        "slug": "moodys",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.571975+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "S&P Global",
+        "ats": "workday",
+        "slug": "spglobal",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.572005+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Fitch Ratings",
+        "ats": "workday",
+        "slug": "fitch",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "workday",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:50.572036+00:00"
+        },
+        "ats_unverified": true
+      }
+    ],
+    "fintech_quant_adjacent": [
+      {
+        "name": "Kalshi",
+        "ats": "ashby",
+        "slug": "kalshi",
+        "status": "verified",
+        "fit": "SURVEILLANCE_COMPLIANCE",
+        "alt_ats": "greenhouse",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 25,
+          "method": "ashby",
+          "detail": "25 open postings",
+          "checked_at": "2026-05-17T19:43:52.988420+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Polymarket",
+        "ats": "ashby",
+        "slug": "polymarket",
+        "status": "inferred",
+        "fit": "SURVEILLANCE_COMPLIANCE",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 42,
+          "method": "ashby",
+          "detail": "42 open postings",
+          "checked_at": "2026-05-17T19:43:55.854695+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Robinhood",
+        "ats": "greenhouse",
+        "slug": "robinhood",
+        "status": "inferred",
+        "fit": "FINANCE_RESEARCH",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 135,
+          "method": "greenhouse",
+          "detail": "135 open postings",
+          "checked_at": "2026-05-17T19:43:56.115199+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Two Sigma",
+        "ats": "greenhouse",
+        "slug": "twosigma",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "stretch": true,
+        "nyc_hq": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:43:59.093817+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Citadel",
+        "ats": "bespoke",
+        "slug": "citadel",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "stretch": true,
+        "note": "Custom career site — flag for manual application",
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "bespoke",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:43:59.093963+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Hudson River Trading",
+        "ats": "greenhouse",
+        "slug": "hudson-river-trading",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "stretch": true,
+        "nyc_hq": true,
+        "note": "Look for HRT apprenticeship",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:02.107475+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Jane Street",
+        "ats": "bespoke",
+        "slug": "janestreet",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "stretch": true,
+        "note": "Bespoke career site",
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "bespoke",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:44:02.107617+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "DRW",
+        "ats": "greenhouse",
+        "slug": "drw",
+        "status": "inferred",
+        "fit": "AI_ML_ENGINEER",
+        "stretch": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:05.119311+00:00"
+        },
+        "ats_unverified": true
+      }
+    ],
+    "healthcare_analytics": [
+      {
+        "name": "Progyny",
+        "ats": "greenhouse",
+        "slug": "progyny",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "nyc_hq": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:08.187492+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Veeva Systems (Crossix)",
+        "ats": "greenhouse",
+        "slug": "veeva",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "nyc_office": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:11.110224+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Flatiron Health",
+        "ats": "greenhouse",
+        "slug": "flatironhealth",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 20,
+          "method": "greenhouse",
+          "detail": "20 open postings",
+          "checked_at": "2026-05-17T19:44:14.190648+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Komodo Health",
+        "ats": "greenhouse",
+        "slug": "komodohealth",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 41,
+          "method": "greenhouse",
+          "detail": "41 open postings",
+          "checked_at": "2026-05-17T19:44:17.108845+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Datavant",
+        "ats": "greenhouse",
+        "slug": "datavant",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:20.103274+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Trilliant Health",
+        "ats": "greenhouse",
+        "slug": "trillianthealth",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:23.105937+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Oscar Health",
+        "ats": "greenhouse",
+        "slug": "oscar",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "nyc_hq": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 238,
+          "method": "greenhouse",
+          "detail": "238 open postings",
+          "checked_at": "2026-05-17T19:44:26.113968+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Cedar",
+        "ats": "greenhouse",
+        "slug": "cedar",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "nyc_hq": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:29.108062+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Capsule",
+        "ats": "greenhouse",
+        "slug": "capsule",
+        "status": "inferred",
+        "fit": "HEALTHCARE_ANALYTICS",
+        "nyc_hq": true,
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:32.102749+00:00"
+        },
+        "ats_unverified": true
+      }
+    ],
+    "public_sector_mission_driven": [
+      {
+        "name": "Recidiviz",
+        "ats": "greenhouse",
+        "slug": "recidiviz",
+        "status": "verified",
+        "fit": "PUBLIC_SECTOR",
+        "nyc_office": true,
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 10,
+          "method": "greenhouse",
+          "detail": "10 open postings",
+          "checked_at": "2026-05-17T19:44:35.093403+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "Brennan Center for Justice",
+        "ats": "bespoke",
+        "slug": "brennancenter",
+        "status": "inferred",
+        "fit": "PUBLIC_SECTOR",
+        "nyc_hq": true,
+        "note": "Lever or bespoke — verify",
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "bespoke",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:44:35.093535+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Code for America",
+        "ats": "greenhouse",
+        "slug": "codeforamerica",
+        "status": "inferred",
+        "fit": "PUBLIC_SECTOR",
+        "verify": {
+          "result": "verified",
+          "http_status": 200,
+          "job_count": 7,
+          "method": "greenhouse",
+          "detail": "7 open postings",
+          "checked_at": "2026-05-17T19:44:38.116501+00:00"
+        },
+        "ats_unverified": false
+      },
+      {
+        "name": "BetaNYC",
+        "ats": "bespoke",
+        "slug": "betanyc",
+        "status": "inferred",
+        "fit": "PUBLIC_SECTOR",
+        "nyc_hq": true,
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "bespoke",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:44:38.116635+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "NYC Mayor's Office of Data Analytics (MODA)",
+        "ats": "bespoke",
+        "slug": "moda",
+        "status": "inferred",
+        "fit": "PUBLIC_SECTOR",
+        "nyc_hq": true,
+        "note": "Apply via nyc.gov/jobs",
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "bespoke",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:44:38.116678+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Manhattan DA's Office",
+        "ats": "bespoke",
+        "slug": "manhattanda",
+        "status": "inferred",
+        "fit": "PUBLIC_SECTOR",
+        "nyc_hq": true,
+        "note": "Apply via manhattanda.org/careers",
+        "verify": {
+          "result": "unsupported",
+          "http_status": null,
+          "job_count": null,
+          "method": "bespoke",
+          "detail": "ATS not slug-verifiable; manual review",
+          "checked_at": "2026-05-17T19:44:38.116713+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "DataKind",
+        "ats": "greenhouse",
+        "slug": "datakind",
+        "status": "inferred",
+        "fit": "PUBLIC_SECTOR",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:41.097409+00:00"
+        },
+        "ats_unverified": true
+      },
+      {
+        "name": "Civis Analytics",
+        "ats": "greenhouse",
+        "slug": "civis",
+        "status": "inferred",
+        "fit": "PUBLIC_SECTOR",
+        "verify": {
+          "result": "not_found",
+          "http_status": 404,
+          "job_count": null,
+          "method": "greenhouse",
+          "detail": "board API returned 404",
+          "checked_at": "2026-05-17T19:44:44.133701+00:00"
+        },
+        "ats_unverified": true
+      }
+    ]
+  },
+  "search_terms": [
+    "Data Analyst",
+    "Data Scientist",
+    "Junior Data Scientist",
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "MLOps Engineer",
+    "Applied AI",
+    "Analytics Engineer",
+    "Business Analyst",
+    "Marketing Analyst",
+    "Product Analyst",
+    "Surveillance Analyst",
+    "Research Analyst",
+    "Credit Research Analyst",
+    "Policy Analyst",
+    "Risk Analyst",
+    "Compliance Analyst"
+  ],
+  "location_filters": [
+    "New York",
+    "NYC",
+    "New York, NY",
+    "Remote - US",
+    "Remote",
+    "United States"
+  ],
+  "exclude_keywords": [
+    "Senior Staff",
+    "Principal",
+    "Director",
+    "Manager",
+    "VP",
+    "Head of",
+    "Lead Engineer",
+    "Staff Engineer",
+    "Required: 5+ years",
+    "Required: 7+ years",
+    "Must have Masters",
+    "Must have PhD"
+  ],
+  "_verified_at": "2026-05-17T19:44:44.133873+00:00",
+  "_verify_summary": {
+    "verified": 21,
+    "not_found": 21,
+    "unsupported": 17,
+    "error": 0
+  },
+  "_verify_note": "Annotated copy. Each company now has 'ats_unverified' and a 'verify' block. Original data/target_companies.json was NOT modified."
+}

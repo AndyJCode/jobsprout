@@ -1,0 +1,96 @@
+{
+  "summary": "Economics graduate (Queens College, CUNY) with three years of operational experience at Uniqlo analyzing inventory turnover and sales performance under high transaction volume. Completed TripleTen's AI & Machine Learning certification in April 2026; combines SQL, Python, and advanced Excel with careful, detail-first execution.",
+  "skills": [
+    "Excel (advanced)",
+    "SQL",
+    "Python",
+    "pandas",
+    "NumPy",
+    "Jupyter Notebook",
+    "Forecasting",
+    "KPI Reporting",
+    "Hypothesis Testing",
+    "Statistical Analysis",
+    "EDA",
+    "Data Cleaning",
+    "Predictive Modeling",
+    "Feature Engineering",
+    "Customer Segmentation",
+    "Matplotlib",
+    "Seaborn",
+    "Streamlit",
+    "Git/GitHub",
+    "pytest"
+  ],
+  "recent_roles": [
+    {
+      "title": "Customer Experience & Sales Associate",
+      "company": "Uniqlo",
+      "dates": "08/2022 – Present",
+      "highlights": [
+        "Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product recommendations, supporting store revenue targets.",
+        "Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-volume transactions with zero discrepancies."
+      ]
+    },
+    {
+      "title": "Business Development Consulting Intern",
+      "company": "Runwei",
+      "dates": "01/2023 – 05/2023",
+      "highlights": [
+        "Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and market entry opportunities.",
+        "Built financial projection models in Excel to estimate revenue potential, stress-test assumptions, and guide startup strategy.",
+        "Delivered an investor presentation using data visualization to communicate market and financial insights."
+      ]
+    },
+    {
+      "title": "Marketing Assistant Intern",
+      "company": "SYEP",
+      "dates": "06/2022 – 08/2022",
+      "highlights": [
+        "Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to strengthen stakeholder engagement and support funding efforts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Customer Churn Risk Modeling",
+      "description": "Built a classifier identifying high-risk customers; surfaced age, geography, and account balance as the strongest positive predictors of attrition, and active membership as the strongest negative predictor.",
+      "tech_stack": [
+        "Python",
+        "SQL",
+        "Logistic Regression",
+        "Decision Tree",
+        "Random Forest"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Heart Disease Predictive Analytics",
+      "description": "Engineered a reproducible analysis pipeline with experiment tracking, data versioning, drift monitoring, and automated quality checks via GitHub Actions and pytest to enforce data integrity on every update.",
+      "tech_stack": [
+        "Python",
+        "SQL",
+        "GitHub Actions",
+        "pytest"
+      ],
+      "metrics": {}
+    }
+  ],
+  "education": [
+    {
+      "degree": "AI & Machine Learning Professional Certification",
+      "school": "TripleTen",
+      "date": "May 2025 – Apr 2026 (Completed)",
+      "details": "Coursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment"
+    },
+    {
+      "degree": "B.A. Economics",
+      "school": "Queens College, CUNY",
+      "date": "2019 – 2023",
+      "details": "Minor in Business & Liberal Arts | SEEK"
+    }
+  ],
+  "metrics": {},
+  "_source_file": "Resume_Operations_Risk.pdf",
+  "_raw_text": "Andy Jiang\nandyjiang100@gmail.com | 555-010-0000 | New York, NY | linkedin.com/in/andy-jiang-35591a1b8 | github.com/AndyJCode\nSUMMARY\nEconomics graduate (Queens College, CUNY) with three years at Uniqlo analyzing inventory turnover and sales\nperformance under high transaction volume. Completed TripleTen's AI & Machine Learning certification in April 2026;\ncombines SQL, Python, and advanced Excel with detail-first execution.\nSKILLS\n● Languages & Tools: Excel (advanced), SQL, Python, pandas, NumPy, Jupyter Notebook\n● Operational Analytics: Forecasting, KPI Reporting, Hypothesis Testing, Statistical Analysis, EDA, Data Cleaning\n● Risk & Modeling: Predictive Modeling, Feature Engineering, Customer Segmentation\n● Reporting & Reproducibility: Matplotlib, Seaborn, Streamlit, Git/GitHub, pytest\nEXPERIENCE\nCustomer Experience & Sales Associate — Uniqlo 08/2022 – Present\n● Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product\nrecommendations, supporting store revenue targets.\n● Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-\nvolume transactions with zero discrepancies.\nBusiness Development Consulting Intern — Runwei 01/2023 – 05/2023\n● Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and market entry\nopportunities.\n● Built financial projection models in Excel to estimate revenue potential, stress-test assumptions, and guide startup\nstrategy.\n● Delivered an investor presentation using data visualization to communicate market and financial insights.\nMarketing Assistant Intern — SYEP 06/2022 – 08/2022\n● Tracked project workflows, ran outreach campaigns, and built a structured sponsor database in Excel to strengthen\nstakeholder engagement and support funding efforts.\nANALYTICS & RISK PROJECTS\nCustomer Churn Risk Modeling — Banking Dataset 08/2025\n● Built a classifier identifying high-risk customers; surfaced age, geography, and account balance as the strongest positive\npredictors of attrition, and active membership as the strongest negative predictor.\n● Compared Logistic Regression, Decision Tree, and Random Forest classifiers; addressed 9% missing values via mean\nimputation and class imbalance; selected Random Forest as the strongest of the three models on held-out data.\nHeart Disease Predictive Analytics — Reproducible Pipeline 03/2026\n● Engineered a reproducible analysis pipeline with experiment tracking, data versioning, drift monitoring, and automated\nquality checks via GitHub Actions and pytest to enforce data integrity on every update.\nEDUCATION\nTripleTen — AI & Machine Learning Professional Certification (9 mo.) Completed 04/2026\nCoursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment\nQueens College, CUNY — B.A. Economics, Minor in Business & Liberal Arts | SEEK 2019 – 2023"
+}

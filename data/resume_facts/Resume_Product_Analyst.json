@@ -1,0 +1,99 @@
+{
+  "summary": "Economics graduate (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026. Project experience turning customer and product data into decisions: churn-driver analysis, hypothesis testing on video-game sales data, and a Streamlit dashboard that explains model predictions in plain English. Comfortable in SQL, Python, and statistical testing with non-technical stakeholders.",
+  "skills": [
+    "SQL",
+    "Python",
+    "Excel",
+    "pandas",
+    "NumPy",
+    "Jupyter Notebook",
+    "Git/GitHub",
+    "A/B Testing concepts",
+    "KPI Reporting",
+    "Customer Segmentation",
+    "Hypothesis Testing",
+    "EDA",
+    "Matplotlib",
+    "Seaborn",
+    "Streamlit",
+    "Data Cleaning",
+    "Feature Engineering",
+    "Predictive Modeling",
+    "Forecasting",
+    "Time Series",
+    "scikit-learn"
+  ],
+  "recent_roles": [
+    {
+      "title": "Customer Experience & Sales Associate",
+      "company": "Uniqlo",
+      "dates": "08/2022 – Present",
+      "highlights": [
+        "Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product recommendations, supporting store revenue targets.",
+        "Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-volume transactions with zero discrepancies."
+      ]
+    },
+    {
+      "title": "Business Development Consulting Intern",
+      "company": "Runwei",
+      "dates": "01/2023 – 05/2023",
+      "highlights": [
+        "Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and product opportunities.",
+        "Built financial projection models in Excel and delivered an investor presentation translating market and product insights into clear recommendations."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Customer Churn & Segmentation Analysis",
+      "description": "Built customer segments from behavioral and account data; identified age, geography, and account balance as the strongest positive predictors of attrition, and active membership as the strongest retention indicator, to inform product retention strategy.",
+      "tech_stack": [
+        "SQL",
+        "Python",
+        "Logistic Regression",
+        "Decision Tree",
+        "Random Forest"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Diabetes Risk Prediction",
+      "description": "Designed and shipped an interactive Streamlit dashboard surfacing model predictions with LLM-generated plain-English explanations, making complex output accessible to end users.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "XGBoost"
+      ],
+      "metrics": {
+        "ROC-AUC": 0.8551
+      }
+    },
+    {
+      "name": "Video Game Sales Analysis & Forecasting",
+      "description": "Analyzed historical sales across platforms, genres, and regions to identify success drivers and forecast forward-year trends.",
+      "tech_stack": [
+        "Python",
+        "Matplotlib",
+        "Seaborn"
+      ],
+      "metrics": {}
+    }
+  ],
+  "education": [
+    {
+      "degree": "AI & Machine Learning Professional Certification",
+      "school": "TripleTen",
+      "date": "May 2025 – Apr 2026 (Completed)",
+      "details": "Coursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment"
+    },
+    {
+      "degree": "B.A. Economics",
+      "school": "Queens College, CUNY",
+      "date": "2019 – 2023",
+      "details": "Minor in Business & Liberal Arts | SEEK"
+    }
+  ],
+  "metrics": {},
+  "_source_file": "Resume_Product_Analyst.pdf",
+  "_raw_text": "Andy Jiang\nandyjiang100@gmail.com | 555-010-0000 | New York, NY | linkedin.com/in/andy-jiang-35591a1b8 | github.com/AndyJCode\nSUMMARY\nEconomics graduate (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026. Turns\ncustomer and product data into decisions: churn-driver analysis, hypothesis testing, and a Streamlit dashboard that explains\nmodel predictions in plain English.\nSKILLS\n● Languages & Tools: SQL, Python, Excel, pandas, NumPy, Jupyter Notebook, Git/GitHub\n● Product Analytics: A/B Testing concepts, KPI Reporting, Customer Segmentation, Hypothesis Testing, EDA\n● Visualization & Data Prep: Matplotlib, Seaborn, Streamlit, Data Cleaning, Feature Engineering\n● Modeling: Predictive Modeling, Forecasting, Time Series, scikit-learn\nPRODUCT & ANALYTICS PROJECTS\nCustomer Churn & Segmentation Analysis — Banking Product Data 08/2025\n● Built customer segments from behavioral and account data; identified age, geography, and account balance as the\nstrongest positive predictors of attrition, and active membership as the strongest retention indicator, to inform product\nretention strategy.\n● Compared Logistic Regression, Decision Tree, and Random Forest classifiers; addressed 9% missing values via mean\nimputation; selected Random Forest as the strongest of the three models on held-out data.\nDiabetes Risk Prediction — Interactive Product Surface 04/2026\n● Designed and shipped an interactive Streamlit dashboard surfacing model predictions with LLM-generated plain-English\nexplanations, making complex output accessible to end users.\n● Compared six predictive models and selected XGBoost with ROC-AUC of 0.8551 on the test set.\nVideo Game Sales Analysis & Forecasting 07/2025\n● Analyzed historical sales across platforms, genres, and regions to identify success drivers and forecast forward-year\ntrends.\n● Tested statistical hypotheses on user vs. expert review correlations and built regional market profiles using matplotlib\nand seaborn.\nEXPERIENCE\nCustomer Experience & Sales Associate — Uniqlo 08/2022 – Present\n● Analyzed inventory turnover and sales performance metrics to optimize restocking and tailor product\nrecommendations, supporting store revenue targets.\n● Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5; processed high-\nvolume transactions with zero discrepancies.\nBusiness Development Consulting Intern — Runwei 01/2023 – 05/2023\n● Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and product\nopportunities.\n● Built financial projection models in Excel and delivered an investor presentation translating market and product insights\ninto clear recommendations.\nEDUCATION\nTripleTen — AI & Machine Learning Professional Certification (9 mo.) Completed 04/2026\nCoursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment\nQueens College, CUNY — B.A. Economics, Minor in Business & Liberal Arts | SEEK 2019 – 2023"
+}

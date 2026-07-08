@@ -1,0 +1,96 @@
+{
+  "summary": "Economics graduate (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026. Hands-on pattern-detection and monitoring experience: churn-driver analysis, drift monitoring with Evidently, and experiment tracking with MLflow in reproducible Python and SQL workflows. Detail-first habits from three years of high-volume retail operations.",
+  "skills": [
+    "Python",
+    "SQL",
+    "pandas",
+    "NumPy",
+    "Excel",
+    "Jupyter Notebook",
+    "Git/GitHub",
+    "EDA",
+    "Statistical Analysis",
+    "Hypothesis Testing",
+    "Predictive Modeling",
+    "Feature Engineering",
+    "Evidently (drift)",
+    "MLflow (experiment tracking)",
+    "GitHub Actions",
+    "pytest",
+    "Microeconomics",
+    "Macroeconomics",
+    "Econometrics",
+    "Market Research",
+    "Forecasting"
+  ],
+  "recent_roles": [
+    {
+      "title": "Customer Experience & Sales Associate",
+      "company": "Uniqlo",
+      "dates": "08/2022 – Present",
+      "highlights": [
+        "Analyzed inventory turnover and sales performance metrics to optimize restocking.",
+        "Processed high-volume transactions with zero discrepancies.",
+        "Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5."
+      ]
+    },
+    {
+      "title": "Business Development Consulting Intern",
+      "company": "Runwei",
+      "dates": "01/2023 – 05/2023",
+      "highlights": [
+        "Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and market entry opportunities.",
+        "Built financial projection models in Excel and delivered an investor presentation translating complex findings into clear written recommendations for senior stakeholders."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Customer Churn Analysis — Signal-vs-Noise Pattern Detection",
+      "description": "Distinguished real churn signal from noise across a banking dataset; surfaced age, geography (Germany), and account balance as the strongest positive predictors of attrition, and active membership as the strongest negative predictor.",
+      "tech_stack": [
+        "Python",
+        "SQL"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Heart Disease MLOps Pipeline — Continuous Monitoring & Drift Detection",
+      "description": "Built a reproducible analysis pipeline with Evidently for continuous data drift monitoring, training the instinct for when system behavior has shifted in a way that should trigger human review.",
+      "tech_stack": [
+        "Python",
+        "Evidently",
+        "MLflow",
+        "GitHub Actions",
+        "pytest"
+      ],
+      "metrics": {}
+    },
+    {
+      "name": "Video Game Sales Analysis & Forecasting",
+      "description": "Tested statistical hypotheses across platforms, genres, and regions; measured correlations between user and expert review scores; engineered calculated sales columns to ensure dataset accuracy before downstream analysis.",
+      "tech_stack": [
+        "Python",
+        "SQL"
+      ],
+      "metrics": {}
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.A. Economics",
+      "school": "Queens College, CUNY",
+      "date": "2019 – 2023",
+      "details": "Minor in Business & Liberal Arts"
+    },
+    {
+      "degree": "AI & Machine Learning Professional Certification",
+      "school": "TripleTen",
+      "date": "May 2025 – Apr 2026 (Completed)",
+      "details": "Coursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment"
+    }
+  ],
+  "metrics": {},
+  "_source_file": "Resume_Surveillance.pdf",
+  "_raw_text": "Andy Jiang\nandyjiang100@gmail.com | 555-010-0000 | New York, NY | linkedin.com/in/andy-jiang-35591a1b8 | github.com/AndyJCode\nSUMMARY\nEconomics graduate (Queens College, CUNY) with TripleTen's AI & Machine Learning certification, completed April 2026.\nPattern-detection and monitoring experience: churn-driver analysis, drift monitoring with Evidently, and experiment tracking\nwith MLflow in reproducible Python and SQL workflows.\nSKILLS\n● Languages & Tools: Python, SQL, pandas, NumPy, Excel, Jupyter Notebook, Git/GitHub\n● Investigative Methods: EDA, Statistical Analysis, Hypothesis Testing, Predictive Modeling, Feature Engineering\n● Continuous Monitoring: Evidently (drift), MLflow (experiment tracking), GitHub Actions, pytest\n● Domain Foundations: Microeconomics, Macroeconomics, Econometrics, Market Research, Forecasting\nINVESTIGATIVE & ANALYTICS PROJECTS\nCustomer Churn Analysis — Signal-vs-Noise Pattern Detection 08/2025\n● Distinguished real churn signal from noise across a banking dataset; surfaced age, geography (Germany), and account\nbalance as the strongest positive predictors of attrition, and active membership as the strongest negative predictor.\n● Compared Logistic Regression, Decision Tree, and Random Forest classifiers; addressed 9% missing values via mean\nimputation; selected Random Forest as the strongest of the three models on held-out data.\nHeart Disease MLOps Pipeline — Continuous Monitoring & Drift Detection 03/2026\n● Built a reproducible analysis pipeline with Evidently for continuous data drift monitoring, training the instinct for when\nsystem behavior has shifted in a way that should trigger human review.\n● Tracked experiments with MLflow and automated integrity checks via GitHub Actions and pytest to enforce data quality\non every update.\nVideo Game Sales Analysis & Forecasting 07/2025\n● Tested statistical hypotheses across platforms, genres, and regions; measured correlations between user and expert\nreview scores; engineered calculated sales columns to ensure dataset accuracy before downstream analysis.\nEXPERIENCE\nBusiness Development Consulting Intern — Runwei 01/2023 – 05/2023\n● Conducted a 7-competitor market analysis with tech stack evaluations, uncovering innovation gaps and market entry\nopportunities.\n● Built financial projection models in Excel and delivered an investor presentation translating complex findings into clear\nwritten recommendations for senior stakeholders.\nCustomer Experience & Sales Associate — Uniqlo 08/2022 – Present\n● Analyzed inventory turnover and sales performance metrics to optimize restocking; processed high-volume transactions\nwith zero discrepancies.\n● Delivered service to 1,000+ customers during peak season, helping maintain store ratings above 4.6/5.\nEDUCATION\nTripleTen — AI & Machine Learning Professional Certification (9 mo.) Completed 04/2026\nCoursework: Python, SQL, Statistics, Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, Cloud Deployment\nQueens College, CUNY — B.A. Economics, Minor in Business & Liberal Arts | SEEK 2019 – 2023"
+}
